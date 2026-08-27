@@ -1,0 +1,72 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.countries-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+
+.country-card {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.country-card:hover{
+  transform: translateY(-4px);
+  box-sizing: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+.country-card:active{
+  transform: scale(0.97);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+
+.flag-wrapper {
+  width: 100%;
+  height: 130px;
+  border-radius: 6px;
+  overflow: hidden;
+  background-color: #f3f4f6;
+}
+
+
+.flag-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+.country-info {
+  text-align: center;
+  margin-top: 12px;
+}
+
+.country-info h3 {
+  margin: 0 0 4px 0;
+  font-size: 1rem;
+}
+
+.country-info p {
+  margin: 0;
+  color: #666;
+  font-size: 0.85rem;
+}
